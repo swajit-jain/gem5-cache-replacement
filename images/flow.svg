@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 415" width="1020" height="415" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker></defs>
+<rect x="410" y="110" width="400" height="185" rx="10" fill="none" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="422" y="283" font-size="13" font-weight="600" fill="#8c959f">gem5 v25.1, RISC-V, SE mode</text>
+<rect x="10" y="135" width="140" height="60" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="80.0" y="161.5" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">workloads/*.c</text>
+<text x="80.0" y="178.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">6 C programs</text>
+<rect x="210" y="135" width="140" height="60" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="280.0" y="161.5" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">RISC-V binaries</text>
+<text x="280.0" y="178.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">static, riscv64 gcc</text>
+<rect x="410" y="15" width="400" height="55" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="610.0" y="39.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">run_experiments.py</text>
+<text x="610.0" y="56.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">4 policies x 6 workloads = 24 runs</text>
+<rect x="880" y="15" width="130" height="55" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="945.0" y="39.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">results.csv</text>
+<text x="945.0" y="56.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">CPI, IPC, miss rate</text>
+<rect x="425" y="150" width="95" height="60" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="472.5" y="176.5" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">MinorCPU</text>
+<text x="472.5" y="193.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">2 GHz</text>
+<rect x="560" y="125" width="120" height="45" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="620.0" y="144.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">L1I 2 kB</text>
+<text x="620.0" y="161.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">LRU</text>
+<rect x="560" y="190" width="120" height="55" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="620.0" y="214.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">L1D 2 kB</text>
+<text x="620.0" y="231.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">policy under test</text>
+<rect x="705" y="150" width="90" height="60" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="750.0" y="176.5" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">Memory</text>
+<text x="750.0" y="193.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">DDR3</text>
+<rect x="880" y="150" width="130" height="55" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="945.0" y="174.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">stats.txt</text>
+<text x="945.0" y="191.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">one per run</text>
+<rect x="430" y="345" width="165" height="55" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="512.5" y="369.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">LRU, BIP</text>
+<text x="512.5" y="386.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">gem5 built-in</text>
+<rect x="625" y="345" width="165" height="55" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="707.5" y="369.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">MODLRU, ADAPTIVE</text>
+<text x="707.5" y="386.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">custom policies</text>
+<path d="M150,165 L210,165" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="152.6" y="143" width="54.800000000000004" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="180.0" y="157" text-anchor="middle" font-size="11.5" fill="#1f2328">compile</text>
+<path d="M350,180 L425,180" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="363.3" y="158" width="48.400000000000006" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="387.5" y="172" text-anchor="middle" font-size="11.5" fill="#1f2328">binary</text>
+<path d="M520,165 L540,165 L540,147.5 L560,147.5" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M520,195 L540,195 L540,217.5 L560,217.5" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M680,147.5 L690,147.5 L690,170 L705,170" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M680,217.5 L690,217.5 L690,195 L705,195" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M810,177.5 L880,177.5" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M945,150 L945,92 L760,92 L760,70" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="829.0" y="80" width="42.0" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="850" y="94" text-anchor="middle" font-size="11.5" fill="#1f2328">parse</text>
+<path d="M810,42 L880,42" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="824.0" y="20" width="42.0" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="845.0" y="34" text-anchor="middle" font-size="11.5" fill="#1f2328">write</text>
+<path d="M500,70 L500,150" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="478.2" y="80" width="163.60000000000002" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="560" y="94" text-anchor="middle" font-size="11.5" fill="#1f2328">set L1D policy, run gem5</text>
+<path d="M512,345 L512,320 L600,320 L600,245" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M707,345 L707,320 L640,320 L640,245" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="551.0" y="308" width="138.0" height="19" rx="3" fill="#ffffff" stroke="#8c959f" stroke-width="0.6"/>
+<text x="620" y="322" text-anchor="middle" font-size="11.5" fill="#1f2328">one selected per run</text>
+<rect x="10" y="360" width="18" height="14" rx="3" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="36" y="372" font-size="12" fill="#8c959f">this project</text>
+<rect x="10" y="384" width="18" height="14" rx="3" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="36" y="396" font-size="12" fill="#8c959f">gem5 / toolchain</text>
+</svg>
